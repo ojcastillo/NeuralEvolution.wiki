@@ -2,11 +2,11 @@
 
 RN_BP permite la construcción y uso de una Red Neuronal Artificial con algoritmo de aprendizaje: Retropropagacion del Error. El algoritmo utiliza la regla delta generalizada con la adición de término de momentum.
 
-## Modo de uso:
+## Modo de uso
 
 `RN_BP [opciones] [modo] [argumentos-modo]`
 
-### OPCIONES DISPONIBLES: 
+### Opciones Disponibles: 
 
      --help (-h)      		Muestra un mensaje de ayuda con instrucciones similares a estas.
 
@@ -15,16 +15,16 @@ RN_BP permite la construcción y uso de una Red Neuronal Artificial con algoritm
      --debug=[y/n]     		Indica si se desean mostrar los mensajes de 
                       		errores (y = 'si', n = 'no') Default: 'y' 
 
-     --mensajes=[y/n] 	Indica si se desea que el programa imprima 
+     --mensajes=[y/n] 	        Indica si se desea que el programa imprima 
                       		mensajes por pantalla con reportes de estado. 
                       		(y = 'si', n = 'no') Default: 'y' 
 
-### MODOS DE EJECUCION: 
+### Modos de Ejecución: 
 
            0          		Modo de interrogatorio. 
            1          		Modo de entrenamiento e interrogatorio. 
 
-## ARGUMENTOS DE CADA MODO 
+## Argumentos Válidos 
 
 ### Modo interrogatorio 
 
