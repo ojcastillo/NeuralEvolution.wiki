@@ -1,4 +1,4 @@
-## Programa NeuralEvolution
+## Programa: NeuralEvolution
 
 NeuralEvolution es un Algoritmo Genético optimizador de Redes Neuronales Artificiales entrenadas por el algoritmo de aprendizaje Retropropagación del Error.
 
