@@ -1,10 +1,12 @@
-## Programa: NeuralEvolution
+# Programa: NeuralEvolution
 
 NeuralEvolution es un Algoritmo Genético optimizador de Redes Neuronales Artificiales entrenadas por el algoritmo de aprendizaje Retropropagación del Error.
 
-Modo de uso: `NeuralEvolution [opciones] [argumentos] `
+## Modo de uso
+
+`NeuralEvolution [opciones] [argumentos] `
  
-### OPCIONES DISPONIBLES: 
+### Opciones disponibles 
 
     --help (-h)      		Muestra un mensaje de ayuda con instrucciones similares a estas
 
@@ -17,7 +19,7 @@ Modo de uso: `NeuralEvolution [opciones] [argumentos] `
                       		mensajes por pantalla con reportes de		                               
                       		(y = 'si', n = 'no') Default: 'y'
 
-### ARGUMENTOS VÁLIDOS 
+## Argumentos Válidos
 
 Para iniciar la ejecución del programa NeuralEvolution, se deben especificar 11 parámetros obligatorios en el siguiente orden: 
 
